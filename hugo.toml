@@ -1,0 +1,5 @@
+baseURL = "https://motogp-data.pages.dev/"
+languageCode = "zh-cn"
+title = "VR-29 MotoGP 数据站"
+[params]
+  description = "记录 MotoGP 数据：积分榜、成绩、发布日期与赛历"
