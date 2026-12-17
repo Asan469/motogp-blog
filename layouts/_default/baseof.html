@@ -1,0 +1,5 @@
+<!DOCTYPE html><html lang="zh-cn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ .Title }} | {{ .Site.Title }}</title>
+<style>body{font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;max-width:820px;margin:0 auto;padding:24px 16px;line-height:1.75;color:#1a1d24;background:#fafafa}header{border-bottom:3px solid #e10600;padding-bottom:12px;margin-bottom:24px}header a{color:#1a1d24;text-decoration:none}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #ddd;padding:8px 10px;text-align:left}th{background:#14161c;color:#fff}tr:nth-child(even){background:#f0f0f3}footer{margin-top:48px;color:#888;font-size:14px;border-top:1px solid #ddd;padding-top:12px}</style>
+</head><body><header><h1><a href="/">{{ .Site.Title }}</a></h1><p>{{ .Site.Params.description }}</p></header>
+{{ block "main" . }}{{ end }}<footer>VR-29 · MotoGP 数据记录</footer></body></html>
